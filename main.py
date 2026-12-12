@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Fridge at 3 a.m.: one 1024x1024 PNG, standard library only.
 """One Image: The Fridge at 3 A.M.
 
 Draws ONE 1024x1024 PNG with nothing but the Python standard library
